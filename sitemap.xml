@@ -6,6 +6,7 @@
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/anthropic-claude-review-2026-beyond-chatgpt-what-developers-need-to-know.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/api-gateways-saas-2026-kong-vs-tyk-vs-apache-apisix.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/apple-intelligence-review-2026-is-it-actually-useful-on-mac-and-iphone.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/auth-provider-should-3-person-startup-team-pick-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/auth0-vs-clerk-vs-supabase-auth-2026-best-authentication-for-saas-apps.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/aws-vs-gcp-vs-azure-2026-which-cloud-platform-should-indie-developers-choose.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/best-ai-coding-tools-for-solo-founders-2026-ship-faster-without-a-team.html</loc></url>
@@ -29,10 +30,12 @@
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/cloudflare-d1-vs-turso-vs-libsql-2026-serverless-sqlite-databases-for-edge-apps.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/crewai-review-2026-multi-agent-framework-ship-better-products.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/cursor-ai-vs-github-copilot-2026-which-ai-code-editor-actually-ships-products.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/cursor-lose-context-large-repos-2026-guide-solo-devs.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/deepseek-review-2026-open-weight-reasoning-model-ai-pricing-developers.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/devin-vs-cursor-vs-windsurf-2026-which-ai-coding-assistant-actually-delivers.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/do-you-actually-need-opentelemetry-your-llm-app-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/do-you-need-dedicated-vector-database-your-ai-app-2026.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/do-you-need-trigger-dev-or-inngest-background-jobs-next-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/docker-desktop-vs-rancher-vs-orbstack-container-tools-2026-dup-78.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/docker-vs-podman-vs-containerd-2026-best-container-runtime.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/eval-tools-do-indie-devs-need-before-shipping-ai-2026.html</loc></url>
@@ -56,6 +59,8 @@
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/hyperdx-review-2026-open-source-observability-platform.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/is-expo-eas-worth-it-solo-devs-shipping-mobile-apps-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/is-groq-worth-it-solo-devs-chasing-low-latency-2026.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/is-polar-worth-merchant-record-fee-solo-saas-2026.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/is-upstash-worth-it-bursty-side-projects-tight-budget-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/is-vercel-ai-sdk-worth-it-solo-founders-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/jasper-review-2026-ai-writing-platform-content-teams.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/linear-review-2026-the-project-management-tool-developers-actually-like.html</loc></url>
@@ -78,6 +83,7 @@
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/object-storage-should-you-use-user-uploads-budget-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/obsidian-plugins-you-need-in-2026-15-that-actually-make-a-difference.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/obsidian-review-2026-why-creators-love-this-local-first-note-app.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/open-source-feedback-boards-can-you-self-host-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/open-webui-review-2026-the-self-hosted-chatgpt-alternative-for-privacy-conscious-teams.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/openai-o1-review-2026-the-new-reasoning-model-that-thinks.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/openai-o3-vs-claude-4-5-vs-gemini-2-5-flash-2026.html</loc></url>
@@ -94,7 +100,9 @@
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/replit-agent-review-2026-building-apps-with-ai-from-your-browser.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/rest-api-design-maintenance-nightmare-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/running-ai-locally-in-2026-complete-guide-to-free-offline-gpt-4-claude-level-ai.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/self-hosted-email-platform-fits-10k-subscribers-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/should-you-use-rag-graphrag-or-fine-tuning-your-product-2026.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/small-teams-cut-claude-code-token-waste-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/stripe-vs-lemonsqueezy-vs-paddle-2026-best-payment-platform-for-indie-saas.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/supabase-review-2026-building-a-production-app-on-the-open-source-firebase-alternative.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/supabase-vs-firebase-vs-pocketbase-which-backend-platform-should-you-build-on.html</loc></url>
@@ -113,6 +121,7 @@
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/warp-terminal-review-2026-the-modern-terminal-developers-want.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/warp-vs-iterm2-vs-alacritty-best-terminal-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/weights-biases-vs-mlflow-choosing-the-right-mlops-control-plane.html</loc></url>
+<url><loc>https://weiguang1017.github.io/pikvue-notes/notes/what-breaks-when-solo-dev-moves-analytics-off-google-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/what-happens-when-your-llm-provider-goes-down-fallback-design-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/what-is-context-engineering-guide-llm-builders-2026.html</loc></url>
 <url><loc>https://weiguang1017.github.io/pikvue-notes/notes/why-do-long-running-ai-agents-forget-memory-design-guide-2026.html</loc></url>
